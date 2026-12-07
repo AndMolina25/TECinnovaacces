@@ -8,6 +8,21 @@ Sistema web de automatización para reporte, reactivación y reposición de tarj
 **Asignatura:** Fundamentos de Ingeniería de Software (SCC-1007)
 
 ---
+TECinnovaacces/
+├── backend/
+│   ├── app.py
+│   └── requirements.txt
+├── database/
+│   └── schema_y_datos.sql
+├── docs/
+├── frontend/
+│   ├── static/
+│   └── templates/
+│       ├── index.html
+│       ├── panel_alumno.html
+│       ├── panel_guardia.html
+│       └── panel_almacen.html
+└── README.md
 
 ## 1. Descripción del Problema y Solución Propuesta
 
